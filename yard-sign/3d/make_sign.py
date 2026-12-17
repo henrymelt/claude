@@ -120,3 +120,5 @@ if __name__ == "__main__":
     plate_scene.add_geometry(st, node_name="Stand", geom_name="stand")
     plate_scene.export(f"{out}/jeff-renaud-sign-single-color.3mf")
     print("3mf bounds mm:", np.round(plate_scene.bounds, 1).tolist())
+    # Same plate as one STL (sign + stand as two separate bodies in one file).
+    trimesh.util.concatenate([s, st]).export(f"{out}/jeff-renaud-sign-single-color-plate.stl")
