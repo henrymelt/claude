@@ -3,7 +3,7 @@
 Outputs (mm, Z up, sign lies flat face-up on the bed):
   sign-navy.stl          base plate + stakes + raised name (navy filament)
   sign-white.stl         white panel + white lettering (white filament)
-  sign-single-color.stl  both merged, for printing in one filament
+  sign-single-color.stl  one-filament version: raised text, border and dividers
   stand.stl              desk stand with two slots for the stakes
 Fits a Bambu Lab A1 (256 x 256 x 256 mm).
 """
@@ -82,6 +82,14 @@ auth = text_cs("AUTHORIZED BY JEFF RENAUD, CANDIDATE", FONT_BOLD, cap_height=3.2
                cx=W / 2, cy=6.5)
 white = extrude(panel, T, PANEL_Z) + extrude(reelect + lasalle + auth, T, TEXT_Z)
 
+# --- single-colour version: no panel; everything raised so it reads by shadow --
+RELIEF = 1.6
+BORDER = 3.0
+frame = rect(0, 0, W, H) - rect(BORDER, BORDER, W - BORDER, H - BORDER)
+dividers = rect(BORDER, panel_y0 - 1, W - BORDER, panel_y0 + 1) + \
+    rect(BORDER, panel_y1 - 1, W - BORDER, panel_y1 + 1)
+single = navy_base + extrude(frame + dividers + name + reelect + lasalle + auth, T, RELIEF)
+
 # --- desk stand --------------------------------------------------------------
 SW, SD, SH = 130.0, 24.0, 14.0
 stand = m3d.Manifold.cube((SW, SD, SH)).translate((W / 2 - SW / 2, -LEG_L - 40, 0))
@@ -103,7 +111,7 @@ if __name__ == "__main__":
     out = os.path.dirname(os.path.abspath(__file__))
     n = save(navy, f"{out}/sign-navy.stl")
     w = save(white, f"{out}/sign-white.stl")
-    s = save(navy + white, f"{out}/sign-single-color.stl")
+    s = save(single, f"{out}/sign-single-color.stl")
     st = save(stand, f"{out}/stand.stl")
     for label, tm in [("navy", n), ("white", w), ("single", s), ("stand", st)]:
         print(label, "watertight" if tm.is_watertight else "NOT watertight",
