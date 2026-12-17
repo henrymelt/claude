@@ -8,6 +8,5 @@
   <text x="1200" y="1200" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="340" fill="#0B2A5B" textLength="2060" lengthAdjust="spacingAndGlyphs">RENAUD</text>
   <!-- bottom band -->
   <rect y="1380" width="2400" height="420" fill="#0B2A5B"/>
-  <text x="1200" y="1620" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="150" letter-spacing="20" fill="#FFFFFF">LASALLE</text>
-  <text x="1200" y="1740" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-size="36" fill="#FFFFFF" opacity="0.85">Authorized by Jeff Renaud, Candidate</text>
+  <text x="1200" y="1645" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="150" letter-spacing="20" fill="#FFFFFF">LASALLE</text>
 </svg>

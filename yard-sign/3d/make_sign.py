@@ -16,7 +16,6 @@ from matplotlib.textpath import TextPath
 from matplotlib.font_manager import FontProperties
 
 FONT_BLACK = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
-FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 
 W, H = 200.0, 150.0       # sign face
 T = 2.4                   # plate thickness
@@ -77,10 +76,8 @@ navy = navy_base + extrude(name, T, TEXT_Z)
 # --- white body: panel (minus name) + band lettering ------------------------
 panel = rect(0, panel_y0, W, panel_y1) - name.offset(0.15, m3d.JoinType.Round)
 reelect = text_cs("RE-ELECT", FONT_BLACK, cap_height=15, cx=W / 2, cy=H - BAND / 2)
-lasalle = text_cs("LASALLE", FONT_BLACK, cap_height=11, cx=W / 2, cy=BAND / 2 + 4)
-auth = text_cs("AUTHORIZED BY JEFF RENAUD, CANDIDATE", FONT_BOLD, cap_height=3.2,
-               cx=W / 2, cy=6.5)
-white = extrude(panel, T, PANEL_Z) + extrude(reelect + lasalle + auth, T, TEXT_Z)
+lasalle = text_cs("LASALLE", FONT_BLACK, cap_height=12, cx=W / 2, cy=BAND / 2)
+white = extrude(panel, T, PANEL_Z) + extrude(reelect + lasalle, T, TEXT_Z)
 
 # --- single-colour version: no panel; everything raised so it reads by shadow --
 RELIEF = 1.6
@@ -88,7 +85,7 @@ BORDER = 3.0
 frame = rect(0, 0, W, H) - rect(BORDER, BORDER, W - BORDER, H - BORDER)
 dividers = rect(BORDER, panel_y0 - 1, W - BORDER, panel_y0 + 1) + \
     rect(BORDER, panel_y1 - 1, W - BORDER, panel_y1 + 1)
-single = navy_base + extrude(frame + dividers + name + reelect + lasalle + auth, T, RELIEF)
+single = navy_base + extrude(frame + dividers + name + reelect + lasalle, T, RELIEF)
 
 # --- desk stand --------------------------------------------------------------
 SW, SD, SH = 130.0, 24.0, 14.0

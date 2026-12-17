@@ -27,5 +27,4 @@ Print `sign-single-color.stl` (preview: `preview-single-color.png`).
 Print `stand.stl` on its own and push the stakes into the slots. The pointed stakes can also go straight into a plant pot.
 
 ## Notes
-- The "Authorized by…" line is small (3.2 mm capitals). Print it with 0.12 mm layers, or delete that line in `make_sign.py` if it comes out soft.
 - To change any text or size, edit `make_sign.py` and run `python3 make_sign.py`. It needs `pip install manifold3d trimesh shapely matplotlib numpy`.
