@@ -1,37 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1800" width="2400" height="1800">
-  <defs>
-    <g id="star"><polygon points="0,-50 11.8,-16.2 47.6,-15.5 19,6.2 29.4,40.5 0,20 -29.4,40.5 -19,6.2 -47.6,-15.5 -11.8,-16.2"/></g>
-  </defs>
-  <!-- background -->
-  <rect width="2400" height="1800" fill="#0B2A5B"/>
-  <!-- white inner panel -->
-  <rect x="60" y="60" width="2280" height="1680" fill="#FFFFFF"/>
-  <!-- top navy band -->
-  <rect x="60" y="60" width="2280" height="420" fill="#0B2A5B"/>
-  <rect x="60" y="300" width="2280" height="180" fill="#0B2A5B"/>
-  <!-- stars row -->
-  <g fill="#FFFFFF">
-    <use href="#star" transform="translate(1040,150) scale(0.9)"/>
-    <use href="#star" transform="translate(1200,135) scale(1.1)"/>
-    <use href="#star" transform="translate(1360,150) scale(0.9)"/>
-  </g>
-  <!-- RE-ELECT -->
-  <text x="1200" y="420" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="200" letter-spacing="40" fill="#FFFFFF">RE-ELECT</text>
-  <!-- red stripe -->
-  <rect x="60" y="480" width="2280" height="40" fill="#C8102E"/>
+  <rect width="2400" height="1800" fill="#FFFFFF"/>
+  <!-- top band -->
+  <rect width="2400" height="420" fill="#0B2A5B"/>
+  <text x="1200" y="290" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="190" letter-spacing="36" fill="#FFFFFF">RE-ELECT</text>
   <!-- name -->
-  <text x="1200" y="760" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="230" letter-spacing="10" fill="#0B2A5B">JEFF</text>
-  <text x="1200" y="1080" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="330" letter-spacing="6" fill="#C8102E" textLength="2000" lengthAdjust="spacingAndGlyphs">RENAUD</text>
-  <!-- divider with stars -->
-  <rect x="300" y="1160" width="700" height="14" fill="#0B2A5B"/>
-  <rect x="1400" y="1160" width="700" height="14" fill="#0B2A5B"/>
-  <g fill="#C8102E"><use href="#star" transform="translate(1200,1167) scale(0.8)"/></g>
-  <!-- tagline -->
-  <text x="1200" y="1330" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="110" letter-spacing="8" fill="#0B2A5B">PROVEN LEADERSHIP</text>
-  <text x="1200" y="1450" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="400" font-style="italic" font-size="80" fill="#0B2A5B">Working for You</text>
-  <!-- bottom red band -->
-  <rect x="60" y="1540" width="2280" height="200" fill="#C8102E"/>
-  <rect x="60" y="1540" width="2280" height="100" fill="#C8102E"/>
-  <text x="1200" y="1640" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="80" letter-spacing="14" fill="#FFFFFF">VOTE · ELECTION DAY</text>
-  <text x="1200" y="1712" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-size="36" fill="#FFFFFF" opacity="0.9">Paid for by the Committee to Re-Elect Jeff Renaud</text>
+  <text x="1200" y="830" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="260" fill="#0B2A5B">JEFF</text>
+  <text x="1200" y="1200" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="340" fill="#0B2A5B" textLength="2060" lengthAdjust="spacingAndGlyphs">RENAUD</text>
+  <!-- bottom band -->
+  <rect y="1380" width="2400" height="420" fill="#0B2A5B"/>
+  <text x="1200" y="1620" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="150" letter-spacing="20" fill="#FFFFFF">LASALLE</text>
+  <text x="1200" y="1740" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-size="36" fill="#FFFFFF" opacity="0.85">Authorized by Jeff Renaud, Candidate</text>
 </svg>
