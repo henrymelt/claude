@@ -113,3 +113,10 @@ if __name__ == "__main__":
     for label, tm in [("navy", n), ("white", w), ("single", s), ("stand", st)]:
         print(label, "watertight" if tm.is_watertight else "NOT watertight",
               "extents mm:", np.round(tm.extents, 1))
+
+    # Single-colour print plate as 3MF: sign + stand, already laid out for the A1 bed.
+    plate_scene = trimesh.Scene()
+    plate_scene.add_geometry(s, node_name="Jeff Renaud sign", geom_name="sign")
+    plate_scene.add_geometry(st, node_name="Stand", geom_name="stand")
+    plate_scene.export(f"{out}/jeff-renaud-sign-single-color.3mf")
+    print("3mf bounds mm:", np.round(plate_scene.bounds, 1).tolist())
